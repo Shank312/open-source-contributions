@@ -6,7 +6,7 @@ sys.path.insert(
     0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 )
 
-from preproc_patch import preprocess_text
+from preproc_patch import preprocess_text  # noqa: E402
 
 
 def test_preprocess_none():
